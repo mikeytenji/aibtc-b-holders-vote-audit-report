@@ -1,0 +1,7 @@
+[project]
+name = "b-vote-sim"
+cache_dir = "./.cache"
+[contracts.b-blocks-vote]
+path = "contracts/b-blocks-vote.clar"
+clarity_version = 7
+epoch = "latest"
