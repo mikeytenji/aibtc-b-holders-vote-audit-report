@@ -1,0 +1,10 @@
+{ notification: "b-vote", payload: { points: u4352419915003188, voter: 'SMAQBT70FCQQQZ56DJW0YKDY5SXPSN1KD8DJ8WPP, yes: true } } (b-blocks-vote:46)
+SMAQBT70FC YES (ok { notification: "b-vote", payload: { points: u4352419915003188, voter: 'SMAQBT70FCQQQZ56DJW0YKDY5SXPSN1KD8DJ8WPP, yes: true } })
+SMAQBT70FC YES (err u101)
+SPWK34YZPV NO (err u103)
+{ notification: "b-vote", payload: { points: u4150146976514883, voter: 'SPWK34YZPVW724K9C8NRZA6VT4YDA2PB5SSD1VYF, yes: false } } (b-blocks-vote:46)
+SPWK34YZPV NO (ok { notification: "b-vote", payload: { points: u4150146976514883, voter: 'SPWK34YZPVW724K9C8NRZA6VT4YDA2PB5SSD1VYF, yes: false } })
+ST1PQHQKV0 YES (err u100)
+{ destination: 'SM2JTZ2DHHQFS6J3KVFTPCV72MCN0C03J2ZH6K039, ended: false, no: u4150146976514883, passed: false, quorum: u5048537849229392, snapshot-block: u9738858, total: u50485378492293923, vote-end: u1010, yes: u4352419915003188 }
+{ destination: 'SM2JTZ2DHHQFS6J3KVFTPCV72MCN0C03J2ZH6K039, ended: true, no: u4150146976514883, passed: true, quorum: u5048537849229392, snapshot-block: u9738858, total: u50485378492293923, vote-end: u1010, yes: u4352419915003188 }
+SP4BFY10R3 YES (err u102)
